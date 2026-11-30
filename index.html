@@ -138,8 +138,8 @@ body {
   <div>→ <strong>⚠️ 現況（11/2）：</strong>7、8、9、10 月<strong>連續四個月零進度</strong>。每次的處理都是「再延一個月、再減量一點」，四次都失敗 — 問題不在量，在於<strong>平日晚上這個時段本身推不動創作型工作</strong></div>
   <div>→ <strong>策略改變：</strong>不再假裝平日晚上能做設計。把唯一一段連續時間（農曆年假）當成真正的工作區塊，平日只負責「讓年假能立刻開工」</div>
   <div>→ <strong>開發方式：AI 開發，設計完成即發佈</strong> — 沒有獨立的實作/部署階段，所以「做完頁面」和「上線」是同一件事，不另外佔時間</div>
-  <div>→ <strong>順序：做完 Ａ 再弄 Ｂ。</strong>專案 Ａ <strong>已有文字稿＋大致排版</strong>，只剩視覺細節，<strong>11 月一個月收完並上線</strong></div>
-  <div>→ <strong>12 月～27/1 做備料（寫字，不做視覺）：</strong>12 月把 Ｂ 推到「Ａ 原本的狀態」（文字稿＋大致排版）→ 27/1 整理自介簡報的文字內容。這兩件平日晚上做得動</div>
+  <div>→ <strong>順序：做完 Ａ 再弄 Ｂ。</strong>專案 Ａ <strong>已有文字稿＋大致排版</strong>，只剩視覺細節 — 原訂 11 月收完，<strong>未完成，順延到 12 月</strong></div>
+  <div>→ <strong>Ｂ 備料跟著往後移到 27/1（寫字，不做視覺）：</strong>把 Ｂ 推到「Ａ 原本的狀態」（文字稿＋大致排版），年假才能直接做 Ｂ 的視覺。自介簡報文字降為有餘力再做</div>
   <div>→ <strong>⭐ 農曆年假（約 2/5-2/14）集中火力：</strong>依序做 ① 專案 Ｂ 視覺完成上線 → ② 網站整體調整 → ③ 自介簡報視覺（有餘力）。<strong>按順序做，做不完就停在哪裡</strong>，前兩項完成就算成功</div>
   <div>→ <strong>備案：</strong>若 Ａ 到年假還沒收完，年假第一件事是補完 Ａ，再往下走 — <strong>不要兩個專案都半成品</strong></div>
   <div>→ <strong>健康：</strong>6 月牙齒檢查（已完成）、12 月健康檢查</div>
@@ -148,7 +148,7 @@ body {
   <div>→ <strong>不是考照，是回訓：</strong>駕照很久以前就考到了，問題是太久沒開、手感沒了 — 需要的是<strong>道路駕駛課程</strong>，終點也不是證照，而是<strong>能真的獨自上路</strong></div>
   <div>→ <strong>這次的排法不一樣：</strong>前幾次它都被標成「輕量 / 有空再說」，等於永遠排在作品集後面 — 這次<strong>不標輕量</strong>，並明確走<strong>週末時段</strong>，和平日晚上的作品集互不搶時間</div>
   <div>→ <strong>開車時程（11/30 調整）：</strong>報名與練習移到 2027 — 27/1 報名＋熟悉車感 → 27/2 市區實際路況（年假前後的週末，年假本身教練多半停課）→ <strong>27/3 能獨自開車完成一趟實際行程 ✓</strong></div>
-  <div>→ <strong>📱 12 月新增 APP 推廣：</strong>自己開發的 APP 已上線，今年最後一個月只做兩件事 — 作品集準備（專案 Ｂ 備料）＋ APP 上線後推廣</div>
+  <div>→ <strong>📱 12 月新增 APP 推廣：</strong>自己開發的 APP 已上線，今年最後一個月只做兩件事 — 專案 Ａ 收尾上線＋ APP 上線後推廣</div>
   <div>→ 每週扣掉 3 晚運動，實際可用 ≈ <strong>1-2 個平日晚上 + 週末</strong></div>
 </div>
 
@@ -220,26 +220,26 @@ const MONTHS = [
       { text:"（未推進）作品集：第二個專案頁面",  tag:"job", light:true },
     ]},
 
-  { num:11, label:"十一月", phase:"prep",      phaseName:"專案 Ａ 完成上線 ✓",
-    tracks:["portfolio"], weekNote:"AI 開發 · 視覺調完即發佈，沒有額外的實作階段",
+  { num:11, label:"十一月", phase:"stall",     phaseName:"⚠️ 未收完 · Ａ 順延至 12 月",
+    tracks:["portfolio"], weekNote:"專案 Ａ 未完成 → 移到 12 月",
     items:[
-      { text:"專案 Ａ：視覺細節調整 → 直接上線 ✓", tag:"portfolio" },
-      { text:"追蹤永豐 offer 進度",              tag:"newjob", light:true },
+      { text:"（順延）專案 Ａ 視覺細節 → 上線，移至 12 月", tag:"portfolio", light:true },
     ]},
-  { num:12, label:"十二月", phase:"prep",      phaseName:"作品集準備 + APP 推廣",
-    tracks:["portfolio","app","health"], weekNote:"今年最後一個月 · 只做作品集準備與 APP 推廣兩件事",
+  { num:12, label:"十二月", phase:"prep",      phaseName:"專案 Ａ 上線 + APP 推廣",
+    tracks:["portfolio","app","health"], weekNote:"今年最後一個月 · 只做 Ａ 收尾與 APP 推廣兩件事",
     items:[
-      { text:"作品集準備：專案 Ｂ 文字草稿 + 大致排版", tag:"portfolio" },
+      { text:"專案 Ａ：視覺細節調整 → 直接上線 ✓（11 月順延）", tag:"portfolio" },
       { text:"自己開發的 APP：上線後推廣",         tag:"app" },
       { text:"健康檢查",                        tag:"health" },
       { text:"年度總結（作品集 / IG / 技能）",   tag:"life", light:true },
     ]},
 
-  { num:13, label:"一月",   phase:"prep",      phaseName:"簡報備料 + 衝刺前檢查", yearMark:"2027",
+  { num:13, label:"一月",   phase:"prep",      phaseName:"專案 Ｂ 備料 + 衝刺前檢查", yearMark:"2027",
     tracks:["portfolio","drive","newjob"], weekNote:"年假前最後準備 · 年初報名開車，週末開始練",
     items:[
-      { text:"自我介紹簡報：文字內容整理（純文字）", tag:"portfolio" },
+      { text:"專案 Ｂ：文字草稿 + 大致排版（12 月移來）", tag:"portfolio" },
       { text:"報名道路駕駛課程 → 開始練習，熟悉車感（週末）", tag:"drive" },
+      { text:"自我介紹簡報：文字內容整理（有餘力再做）", tag:"portfolio", light:true },
       { text:"確認年假工作環境：Figma 檔、網站專案、素材都就定位", tag:"portfolio", light:true },
       { text:"追蹤永豐 offer / 保持聯繫",        tag:"newjob", light:true },
     ]},
@@ -265,7 +265,7 @@ const MONTHS = [
 ];
 
 const TRACKS = [
-  { label:"作品集/簡報", ranges:[[4,15]], color:"#3D3225", sub:"4-5 素材 → 6-10 停滯（四個月零進度）→ 11 收完 Ａ → 12-27/1 Ｂ 與簡報備料 → 27/2 年假衝刺 ⭐" },
+  { label:"作品集/簡報", ranges:[[4,15]], color:"#3D3225", sub:"4-5 素材 → 6-11 停滯 → 12 收完 Ａ → 27/1 Ｂ 備料 → 27/2 年假衝刺 ⭐" },
   { label:"Vibe",       ranges:[[4,5]],  color:"#4A6FA5", sub:"各完成一個專案作品" },
   { label:"道路駕駛",   ranges:[[13,15]],color:"#5B7B6A", sub:"已有駕照、太久沒開 → 27/1 報名開練 → 27/2 市區路況 → 27/3 能獨自上路 ✓" },
   { label:"APP推廣",    ranges:[[12,12]],color:"#7A5C8A", sub:"自己開發的 APP 已上線 → 12 月做上線後推廣" },
