@@ -123,7 +123,7 @@ body {
 
 <div class="panel">
   <div class="prog-label">
-    <span>整體進度</span>
+    <span id="global-label">整體進度</span>
     <span id="global-pct">0 / 0 完成</span>
   </div>
   <div class="prog-bg"><div class="prog-fill" id="global-bar" style="width:0%"></div></div>
@@ -536,9 +536,16 @@ function buildCards() {
   updateGlobal();
 }
 
+// num 13 以後是 2027 年的月份
+const yearOf = n => n > 12 ? 2027 : 2026;
+// 2026 年底前只算 2026 的項目；2027/1/1 起改算 2027 的項目
+const progressYear = () => Math.max(2026, Math.min(2027, new Date().getFullYear()));
+
 function updateGlobal() {
-  var total = 0, dc = 0;
+  var total = 0, dc = 0, py = progressYear();
+  document.getElementById("global-label").textContent = py + " 整體進度";
   MONTHS.forEach(function(m) {
+    if (yearOf(m.num) !== py) return;
     total += m.items.length;
     m.items.forEach(function(_, i) { if (done.has(key(m.num, i))) dc++; });
   });
